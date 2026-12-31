@@ -57,6 +57,3 @@ mvn clean test package
 Le fichier déployable généré se trouve dans `target/tp2-nombre-mysterieux.war`.
 
 
-1. **IntelliJ IDEA** : ouvrir ce dossier comme projet Maven, configurer un serveur Tomcat 10.1+ (ou GlassFish / Payara) et déployer l’artefact `tp2-nombre-mysterieux:war`.
-2. **Déploiement manuel** : copier `target/tp2-nombre-mysterieux.war` dans le répertoire de déploiement (`webapps/` pour Tomcat, `autodeploy/` pour GlassFish/Payara).
-3. Accéder ensuite à `http://localhost:8080/tp2-nombre-mysterieux/`.
