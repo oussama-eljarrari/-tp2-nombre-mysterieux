@@ -1,0 +1,140 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+}
+
+.card {
+    background: #ffffff;
+    border: 1.5px solid #cbd5e1;
+    border-top: 5px solid #1d4ed8;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+    max-width: 520px;
+    width: 100%;
+    padding: 28px 32px;
+}
+
+.card-win {
+    border-top-color: #047857;
+}
+
+.card-lose {
+    border-top-color: #b91c1c;
+}
+
+h1 {
+    font-size: 1.65rem;
+    text-align: center;
+    color: #0f172a;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #475569;
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+}
+
+.alert {
+    padding: 12px 15px;
+    border-radius: 8px;
+    margin-bottom: 18px;
+    font-size: 0.96rem;
+    line-height: 1.45;
+}
+
+.alert-hint {
+    background: #fffbeb;
+    border: 1px solid #fcd34d;
+    color: #92400e;
+}
+
+.alert-success {
+    background: #ecfdf5;
+    border: 1px solid #6ee7b7;
+    color: #065f46;
+}
+
+.alert-error {
+    background: #fef2f2;
+    border: 1px solid #fca5a5;
+    color: #991b1b;
+}
+
+.form-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.form-row label {
+    font-weight: 600;
+    color: #1e293b;
+    white-space: nowrap;
+}
+
+.form-row input[type="number"] {
+    flex: 1;
+    padding: 10px 12px;
+    font-size: 1rem;
+    border: 1.5px solid #94a3b8;
+    border-radius: 7px;
+    color: #0f172a;
+    outline: none;
+    transition: border-color 0.15s ease;
+}
+
+.form-row input[type="number"]:focus {
+    border-color: #1d4ed8;
+    box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.15);
+}
+
+.counter {
+    margin-bottom: 20px;
+    font-size: 0.98rem;
+    color: #334155;
+}
+
+.actions {
+    text-align: center;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 26px;
+    font-size: 0.98rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: filter 0.15s ease;
+}
+
+.btn:hover {
+    filter: brightness(0.93);
+}
+
+.btn-primary {
+    background: #1d4ed8;
+    color: #ffffff;
+}
+
+.btn-success {
+    background: #047857;
+    color: #ffffff;
+}
